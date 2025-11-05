@@ -1,0 +1,14 @@
+C:\Users\24714193805\Desktop\sistema_de_funcionarios\bin\Debug\net9.0\sistema_de_funcionarios.exe
+C:\Users\24714193805\Desktop\sistema_de_funcionarios\bin\Debug\net9.0\sistema_de_funcionarios.deps.json
+C:\Users\24714193805\Desktop\sistema_de_funcionarios\bin\Debug\net9.0\sistema_de_funcionarios.runtimeconfig.json
+C:\Users\24714193805\Desktop\sistema_de_funcionarios\bin\Debug\net9.0\sistema_de_funcionarios.dll
+C:\Users\24714193805\Desktop\sistema_de_funcionarios\bin\Debug\net9.0\sistema_de_funcionarios.pdb
+C:\Users\24714193805\Desktop\sistema_de_funcionarios\obj\Debug\net9.0\sistema_de_funcionarios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\24714193805\Desktop\sistema_de_funcionarios\obj\Debug\net9.0\sistema_de_funcionarios.AssemblyInfoInputs.cache
+C:\Users\24714193805\Desktop\sistema_de_funcionarios\obj\Debug\net9.0\sistema_de_funcionarios.AssemblyInfo.cs
+C:\Users\24714193805\Desktop\sistema_de_funcionarios\obj\Debug\net9.0\sistema_de_funcionarios.csproj.CoreCompileInputs.cache
+C:\Users\24714193805\Desktop\sistema_de_funcionarios\obj\Debug\net9.0\sistema_de_funcionarios.dll
+C:\Users\24714193805\Desktop\sistema_de_funcionarios\obj\Debug\net9.0\refint\sistema_de_funcionarios.dll
+C:\Users\24714193805\Desktop\sistema_de_funcionarios\obj\Debug\net9.0\sistema_de_funcionarios.pdb
+C:\Users\24714193805\Desktop\sistema_de_funcionarios\obj\Debug\net9.0\sistema_de_funcionarios.genruntimeconfig.cache
+C:\Users\24714193805\Desktop\sistema_de_funcionarios\obj\Debug\net9.0\ref\sistema_de_funcionarios.dll
