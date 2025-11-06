@@ -13,6 +13,19 @@
 <th>Ações</th>
 </tr>
 
+@foreach(var funcionario in Model){
+    <tr>
+    
+    <td>@funcionario.Nome</td>
+    <td>@funcionario.GetType().Nome</td> @* Mostra o tipo do bojeto funcionario, se é gerente ou vendedor*@
+    <td>R$ @funcionario.SalarioBase</td>
+    <td>R$ @funcionario.CalcularSalrio</td>
+    <td>
+    <a asp-action="Deletar" aps-route-id="funcionario.Id" class="btn-danger">Excluir</a>
+    
+    </td>
+    </tr>
 
+}
 
 </table>

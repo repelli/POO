@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("sistema_de_funcionarios")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cd53569a1a5558e25a3781bc077ca97cc530c2b7")]
 [assembly: System.Reflection.AssemblyProductAttribute("sistema_de_funcionarios")]
 [assembly: System.Reflection.AssemblyTitleAttribute("sistema_de_funcionarios")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

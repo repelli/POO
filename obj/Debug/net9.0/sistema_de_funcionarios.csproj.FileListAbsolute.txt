@@ -6,3 +6,5 @@ C:\Users\24714193805\Desktop\sistema_de_funcionarios\obj\Debug\net9.0\sistema_de
 C:\Users\24714193805\Desktop\sistema_de_funcionarios\obj\Debug\net9.0\sistema_de_funcionarios.MvcApplicationPartsAssemblyInfo.cache
 C:\Users\24714193805\Desktop\sistema_de_funcionarios\obj\Debug\net9.0\sistema_de_funcionarios.RazorAssemblyInfo.cache
 C:\Users\24714193805\Desktop\sistema_de_funcionarios\obj\Debug\net9.0\sistema_de_funcionarios.RazorAssemblyInfo.cs
+C:\Users\24714193805\Desktop\sistema_de_funcionarios\obj\Debug\net9.0\sistema_de_funcionarios.csproj.AssemblyReference.cache
+C:\Users\24714193805\Desktop\sistema_de_funcionarios\obj\Debug\net9.0\sistema_de_funcionarios.sourcelink.json

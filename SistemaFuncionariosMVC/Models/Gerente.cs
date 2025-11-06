@@ -2,7 +2,7 @@
 
 namespace SistemaFuncionariosMVC.Models
 {
-    public class Gerente : Funcionario
+    public class Gerente : Funcionarios
     {
         public Gerente()
         {
